@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOPER 隐私政策</title>
+<style>
+  body { max-width: 860px; margin: 40px auto; padding: 0 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.8; color: #222; }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+  h3 { font-size: 17px; margin-top: 24px; }
+  .meta { color: #666; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f7f7f7; }
+  code { background: #f5f5f5; padding: 1px 5px; border-radius: 4px; }
+  .note { background: #fff8e1; border-left: 4px solid #ffb300; padding: 10px 14px; margin: 16px 0; }
+  .placeholder { color: #c62828; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>VOPER 隐私政策</h1>
+<p class="meta">最后更新：2026 年 12 月 3 日　|　适用版本：VOPER Android 版</p>
+
+<p>VOPER（以下简称“本应用”）是一款本地音乐播放器，由个人开发者开发。我们非常重视您的隐私。本政策说明本应用处理哪些信息、如何处理，以及您拥有的选择。</p>
+
+<p><strong>本应用不含广告、不含第三方分析或统计 SDK、不需要注册账号。</strong></p>
+
+<h2>一、我们处理的信息</h2>
+
+<h3>1. 本地文件（音频与歌词）：仅本地处理，不上传</h3>
+<ul>
+  <li>本应用会读取您<strong>明确选择授权的音乐文件夹</strong>中的音频文件（曲名、艺术家、专辑、时长等元数据），用于构建音乐库并播放。</li>
+  <li>如果歌曲所在文件夹中存在与歌曲同名的 <code>.lrc</code> 歌词文件，应用会读取它用于显示歌词。</li>
+  <li>应用可能读取音频文件内嵌的封面图片，以及歌曲文件夹中的封面图片文件，用于界面显示。</li>
+  <li>以上所有数据均只在您的设备本地处理，不会上传到任何服务器，也不会与任何第三方共享。</li>
+</ul>
+
+<h3>2. 在线搜索（可选功能）：搜索词发送给第三方接口</h3>
+<ul>
+  <li>当您在搜索页使用“在线”搜索时，您输入的<strong>搜索关键词</strong>会通过 HTTPS 发送给 Apple 的 iTunes Search 公开接口（<code>itunes.apple.com</code>），用于返回歌曲预览（30 秒试听）和封面图片。</li>
+  <li>本应用自身<strong>不存储</strong>您发送过的搜索词；搜索历史仅保存在您设备的本地偏好设置中，可随时在应用内清除。</li>
+  <li>向 Apple 发送的数据由 Apple 按其隐私政策处理，详情请参阅 Apple 隐私政策。</li>
+</ul>
+
+<h3>3. 本地偏好设置：仅保存在您的设备上</h3>
+<ul>
+  <li>主题、强调色、均衡器设置、播放列表、收藏、播放队列、睡眠定时、搜索历史等偏好数据，仅保存在设备本地，用于维持您的使用体验。</li>
+  <li>清除应用数据或卸载应用后，这些数据即被删除。</li>
+</ul>
+
+<h2>二、我们不做什么</h2>
+<ul>
+  <li>不收集您的姓名、电话、邮箱、位置等任何个人信息。</li>
+  <li>不上传您的任何本地音乐文件、歌词或播放记录。</li>
+  <li>不包含广告 SDK、分析统计 SDK 或崩溃上报 SDK。</li>
+  <li>不请求“精细位置”“通讯录”“相机”“麦克风”等与本应用功能无关的权限。</li>
+  <li>不将任何数据出售或共享给其他第三方。</li>
+</ul>
+
+<h2>三、权限说明</h2>
+<table>
+  <thead><tr><th>权限</th><th>用途</th></tr></thead>
+  <tbody>
+    <tr><td>音频媒体权限（<code>READ_MEDIA_AUDIO</code>）</td><td>Android 13 及以上读取您授权文件夹中的音乐文件。</td></tr>
+    <tr><td>存储读取权限（<code>READ_EXTERNAL_STORAGE</code>，仅 Android 12 及以下）</td><td>旧版本 Android 上读取音频文件。</td></tr>
+    <tr><td>网络访问（<code>INTERNET</code>）</td><td>仅用于在线搜索接口请求与在线预览封面下载。</td></tr>
+    <tr><td>前台服务 / 唤醒锁 / 音频设置</td><td>后台持续播放、媒体通知与音频效果所需。</td></tr>
+  </tbody>
+</table>
+<p>本应用不申请“所有文件访问”（<code>MANAGE_EXTERNAL_STORAGE</code>）等任何全盘权限；歌词等非媒体文件通过系统文件夹授权机制（SAF）读取，访问范围仅限您选择的音乐文件夹。</p>
+
+<h2>四、第三方服务</h2>
+<table>
+  <thead><tr><th>服务</th><th>用途</th><th>触发条件</th></tr></thead>
+  <tbody>
+    <tr><td>Apple iTunes Search API</td><td>返回 30 秒试听预览与封面</td><td>仅用户主动使用在线搜索时</td></tr>
+  </tbody>
+</table>
+<p>除上述服务外，本应用不包含广告、统计、崩溃上报或其他会收集个人信息的第三方 SDK。</p>
+
+<h2>五、儿童隐私</h2>
+<p>本应用不面向儿童收集任何数据，也不包含任何针对儿童的内容定向功能。</p>
+
+<h2>六、数据删除</h2>
+<ul>
+  <li>应用内偏好数据：在系统设置中“清除应用数据”或卸载应用即全部删除。</li>
+  <li>本应用没有任何服务器端数据，因此无需也无法提供“删除请求”通道。</li>
+</ul>
+
+<h2>七、政策更新</h2>
+<p>如本应用的功能变化导致数据处理方式变化，我们会在此页面更新本政策并更新“最后更新”日期。</p>
+
+<h2>八、联系我们</h2>
+<p>如对本政策有任何疑问，请通过以下方式联系开发者：</p>
+<p>邮箱：<span class="placeholder">2022466130@qq.cm</span></p>
+
+<!-- <div class="note">发布前请将“【请填入联系邮箱】”替换为真实邮箱，并将本页面托管为可公开访问的 HTTPS URL。</div> -->
+</body>
+</html>
